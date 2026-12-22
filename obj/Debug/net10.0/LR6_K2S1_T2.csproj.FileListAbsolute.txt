@@ -1,0 +1,16 @@
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.AssemblyInfoInputs.cache
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.AssemblyInfo.cs
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.csproj.CoreCompileInputs.cache
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\bin\Debug\net10.0\LR6_K2S1_T2.exe
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\bin\Debug\net10.0\LR6_K2S1_T2.deps.json
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\bin\Debug\net10.0\LR6_K2S1_T2.runtimeconfig.json
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\bin\Debug\net10.0\LR6_K2S1_T2.runtimeconfig.dev.json
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\bin\Debug\net10.0\LR6_K2S1_T2.dll
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\bin\Debug\net10.0\LR6_K2S1_T2.pdb
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.dll
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\refint\LR6_K2S1_T2.dll
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.pdb
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1_T2.genruntimeconfig.cache
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\ref\LR6_K2S1_T2.dll
+C:\Users\vlase\OneDrive\Desktop\Навчання\інші крди\LR6_K2S1_T2\obj\Debug\net10.0\LR6_K2S1.127EBF72.Up2Date
